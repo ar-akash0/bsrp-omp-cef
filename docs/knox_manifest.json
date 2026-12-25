@@ -1,10 +1,10 @@
 {
-  "launcher_version": "1.11",
-  "installer_version": "3.6",
-  "cef_version": "1.4.2-bsrp18004",
+  "launcher_version": "1.12",
+  "installer_version": "3.7",
+  "cef_version": "1.4.2-official-26002",
   "launcher_url": "https://github.com/ar-akash0/bsrp-omp-cef/releases/latest/download/Knox_Launcher.exe",
   "installer_url": "https://github.com/ar-akash0/bsrp-omp-cef/releases/download/knox-v1.0/BSRP_CEF_Installer.exe",
   "cef_url": "https://github.com/ar-akash0/bsrp-omp-cef/releases/latest/download/BSRP_CEF_PC.zip",
   "discord_invite": "https://discord.gg/bengalstate",
-  "news": "BSRP Pad OS 2.5 • Live Camera Flip • Modern /chud HUD • Knox Launcher v1.11"
+  "news": "Official omp-cef v1.4.2 (26002) • ReSA Mobile & PC Ready • Voice Port 26001"
 }

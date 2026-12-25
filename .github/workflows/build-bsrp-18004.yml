@@ -1,0 +1,26 @@
+name: Build BSRP Custom CEF (Port 18004)
+
+on:
+  push:
+    branches:
+      - bsrp-18004
+      - main
+  workflow_dispatch:
+
+jobs:
+  build-client:
+    name: Build Client (x86, Port 18004)
+    uses: ./.github/workflows/build-client-reusable.yml
+    with:
+      version: 1.4.2-bsrp18004
+      cef-version: 158.0.3+g8c29be2+chromium-158.0.8127.18
+      cef-arch: windows32
+      build-type: Release
+
+  build-server:
+    name: Build ServerOmp (x86, Port 18004)
+    uses: ./.github/workflows/build-server-reusable.yml
+    with:
+      target: ServerOmp
+      arch: x86
+      build-type: Release

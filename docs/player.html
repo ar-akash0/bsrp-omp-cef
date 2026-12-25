@@ -25,10 +25,15 @@
 <body>
 <script>
   const params = new URLSearchParams(location.search);
-  const raw = (params.get("v") || "").trim();
-  const id = /^[a-zA-Z0-9_-]{11}$/.test(raw) ? raw : "jfKfPfyJRdk";
+  const rawCh = (params.get("channel") || "").trim();
+  const rawV = (params.get("v") || "").trim();
   const iframe = document.createElement("iframe");
-  iframe.src = "https://www.youtube.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0&playsinline=1&iv_load_policy=3";
+  if (/^UC[a-zA-Z0-9_-]{22}$/.test(rawCh)) {
+    iframe.src = "https://www.youtube.com/embed/live_stream?channel=" + encodeURIComponent(rawCh) + "&autoplay=1&rel=0&playsinline=1";
+  } else {
+    const id = /^[a-zA-Z0-9_-]{11}$/.test(rawV) ? rawV : "jfKfPfyJRdk";
+    iframe.src = "https://www.youtube.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0&playsinline=1&iv_load_policy=3";
+  }
   iframe.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share");
   iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
   iframe.allowFullscreen = true;

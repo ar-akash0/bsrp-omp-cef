@@ -1,6 +1,6 @@
 {
   "launcher_version": "1.12",
-  "installer_version": "3.8",
+  "installer_version": "3.9",
   "cef_version": "1.4.2-official-26002",
   "launcher_url": "https://github.com/ar-akash0/bsrp-omp-cef/releases/latest/download/Knox_Launcher.exe",
   "installer_url": "https://github.com/ar-akash0/bsrp-omp-cef/releases/download/knox-v1.0/BSRP_CEF_Installer.exe",
